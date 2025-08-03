@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      <title>CrewAI - Platform for Multi AI Agents Systems</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="677un4espWor3iHI2gOtT2mIHZlr2cd8CnFJqpzrYNGRq-CJU1DfimYYhUSZKhLZSQBqJU-NSU8AjdLPUErK_Q" />
+    <meta name="csp-nonce" />
+    <link rel="stylesheet" href="https://app.crewai.com/assets/tailwind-ef2c0dd0a7e4d3530c1ba82ad8fea09c6d3adf9b2f22e96be5f3885c2a208aff.css" data-turbo-track="reload" />
+<link rel="stylesheet" href="https://app.crewai.com/assets/inter-font-5d0d71324c0354f480d80102eda445d77f5ede94795e2e47162896b7462ef0a4.css" data-turbo-track="reload" />
+    <link rel="stylesheet" href="https://app.crewai.com/assets/application-4ef292093313c0aa82d97c0b80761eefeb02a08c1b182af92e3240bc5da125ee.css" data-turbo-track="reload" />
+    <link rel="stylesheet" href="https://app.crewai.com/assets/bundle-f0f4e475b7e5e379a49dac9121a0ef961f2cbe34c7104abd877e93773345c1a3.css" data-turbo-track="reload" />
+    <script src="https://app.crewai.com/assets/application-c63b6eaaa055a51350f4b8079f35b8fc69a8ca1663ee16915fb5135e4b83c271.js" data-turbo-track="reload" defer="defer" type="module"></script>
+    
+  <script
+    type="text/javascript"
+    id="hs-script-loader"
+    async
+    defer
+    src="//js-na1.hs-scripts.com/45732688.js"
+  ></script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TDGSXHNKHZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TDGSXHNKHZ');
+  </script>
+
+  <script>
+    window['_fs_host'] = 'fullstory.com';
+    window['_fs_script'] = 'edge.fullstory.com/s/fs.js';
+    window['_fs_org'] = 'o-1YMHVY-na1';
+    window['_fs_namespace'] = 'FS';
+    !function(m,n,e,t,l,o,g,y){var s,f,a=function(h){
+    return!(h in m)||(m.console&&m.console.log&&m.console.log('FullStory namespace conflict. Please set window["_fs_namespace"].'),!1)}(e)
+    ;function p(b){var h,d=[];function j(){h&&(d.forEach((function(b){var d;try{d=b[h[0]]&&b[h[0]](h[1])}catch(h){return void(b[3]&&b[3](h))}
+    d&&d.then?d.then(b[2],b[3]):b[2]&&b[2](d)})),d.length=0)}function r(b){return function(d){h||(h=[b,d],j())}}return b(r(0),r(1)),{
+    then:function(b,h){return p((function(r,i){d.push([b,h,r,i]),j()}))}}}a&&(g=m[e]=function(){var b=function(b,d,j,r){function i(i,c){
+    h(b,d,j,i,c,r)}r=r||2;var c,u=/Async$/;return u.test(b)?(b=b.replace(u,""),"function"==typeof Promise?new Promise(i):p(i)):h(b,d,j,c,c,r)}
+    ;function h(h,d,j,r,i,c){return b._api?b._api(h,d,j,r,i,c):(b.q&&b.q.push([h,d,j,r,i,c]),null)}return b.q=[],b}(),y=function(b){function h(h){
+    "function"==typeof h[4]&&h[4](new Error(b))}var d=g.q;if(d){for(var j=0;j<d.length;j++)h(d[j]);d.length=0,d.push=h}},function(){
+    (o=n.createElement(t)).async=!0,o.crossOrigin="anonymous",o.src="https://"+l,o.onerror=function(){y("Error loading "+l)}
+    ;var b=n.getElementsByTagName(t)[0];b&&b.parentNode?b.parentNode.insertBefore(o,b):n.head.appendChild(o)}(),function(){function b(){}
+    function h(b,h,d){g(b,h,d,1)}function d(b,d,j){h("setProperties",{type:b,properties:d},j)}function j(b,h){d("user",b,h)}function r(b,h,d){j({
+    uid:b},d),h&&j(h,d)}g.identify=r,g.setUserVars=j,g.identifyAccount=b,g.clearUserCookie=b,g.setVars=d,g.event=function(b,d,j){h("trackEvent",{
+    name:b,properties:d},j)},g.anonymize=function(){r(!1)},g.shutdown=function(){h("shutdown")},g.restart=function(){h("restart")},
+    g.log=function(b,d){h("log",{level:b,msg:d})},g.consent=function(b){h("setIdentity",{consent:!arguments.length||b})}}(),s="fetch",
+    f="XMLHttpRequest",g._w={},g._w[f]=m[f],g._w[s]=m[s],m[s]&&(m[s]=function(){return g._w[s].apply(this,arguments)}),g._v="2.0.0")
+    }(window,document,window._fs_namespace,"script",window._fs_script);
+  </script>
+
+    <meta name="sentry-trace" content="835e1ed8b9024cb5a9862afcbf769367-bfa5d44308da4d70-1">
+<meta name="baggage" content="sentry-trace_id=835e1ed8b9024cb5a9862afcbf769367,sentry-sample_rate=1.0,sentry-sampled=true,sentry-environment=production,sentry-public_key=b0e7812c89931714a26476cc11730eda">
+    <script
+      src="https://js.sentry-cdn.com/2cbd596b98aaaf7041ec26ae85b05a88.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+    window.sentryOnLoad = function () {
+      Sentry.init({ environment: "production" });
+    }
+    </script>
+
+  <script type="text/javascript">
+    !function(){
+      var e,t,n;
+      e="e1256ea7e23318f";
+      t=function(){
+        Reo.init({clientID:"e1256ea7e23318f"});
+      };
+      (n=document.createElement("script")).src="https://static.reo.dev/"+e+"/reo.js";
+      n.defer=!0;
+      n.onload=t;
+      document.head.appendChild(n);
+    }();
+  </script>
+
+  </head>
+
+  <body>
+
+    <div class="page-wrapper relative z-[1] bg-white">
+      <div
+  class="
+    h-screen flex min-h-full flex-col justify-center items-center px-6 py-12 lg:px-8
+  "
+>
+  <div
+    class="
+      bg-white rounded-2xl shadow-lg p-8 w-full max-w-[400px] border-2 border-gray-300
+    "
+  >
+    <div class="sm:mx-auto sm:w-full sm:max-w-sm">
+      <img class="mx-auto h-12 w-auto" src="https://app.crewai.com/assets/crewai_plus_logo-5aa5b5ab29de6a0f2d86ca7c27b9dd9f4fd15d81c93412c28fd24102b7c0d08b.png" />
+      <p class="mt-2 text-center text-sm text-gray-600">
+        Enter your email to continue.
+      </p>
+    </div>
+
+    <div class="mt-4 sm:mx-auto sm:w-full sm:max-w-sm">
+      <form class="space-y-6" action="/auth/login" accept-charset="UTF-8" method="get">
+        <div class="mt-2 pb-2">
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="Email address*"
+            required
+            class="
+              block w-full rounded-md border-0 py-3 px-3 text-gray-900 shadow-sm !ring-1
+              ring-inset ring-gray-300 placeholder:text-gray-500 focus:!ring-2
+              focus:ring-inset focus:ring-secondary-color sm:text-sm sm:leading-6
+            "
+          >
+        </div>
+
+        <button
+          type="submit"
+          class="
+            flex w-full justify-center rounded-md !bg-secondary-color px-3 py-3 text-sm
+            font-semibold leading-6 text-white shadow-sm hover:!bg-secondary-color-dark
+            focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2
+            focus-visible:outline-secondary-color
+          "
+          data-turbo="false"
+        >
+          Continue
+        </button>
+</form>    </div>
+  </div>
+</div>
+
+    </div>
+  </body>
+</html>
